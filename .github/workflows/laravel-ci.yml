@@ -18,7 +18,7 @@ jobs:
 
     # 2. setup PHP on Server
     - name: Setup PHP
-      uses: mansimalik/setup-php@v2
+      uses: shivammathur/setup-php@v2
       with:
         php-version: '8.2'
         extensions: mbstring, dom, fileinfo, sqlite3
